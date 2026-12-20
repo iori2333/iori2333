@@ -6,7 +6,6 @@
 profile:
   name: Iori Ren
   handle: iori2333
-  work_handle: lori-ren
   education: NJU
   company: "@NVIDIA"
   location: Shanghai, China
